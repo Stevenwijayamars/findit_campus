@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188184491299",
+    "project_id": "findit-campus-ca0cc",
+    "storage_bucket": "findit-campus-ca0cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188184491299:android:3afa911f9bba71d7368896",
+        "android_client_info": {
+          "package_name": "com.steven.findit_campus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7ZvmHdy4UxcsK6f2nG3ggoQXscGxD9bY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
